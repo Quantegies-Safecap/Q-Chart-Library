@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Q Charts Demo</title>
+  <link rel="stylesheet" href="./lib/chartlib.css" />
+  <link rel="stylesheet" href="./src/demo.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <div class="navbar-inner">
+      <img class="navbar-logo" src="./assets/img/logo.png" alt="Q Charts" />
+      <div class="navbar-title">Q Charts</div>
+    </div>
+  </nav>
+
+  <main class="page">
+
+    <div class="showcase-grid">
+      <section class="card">
+        <div class="card-title">Heatmap + Threshold Filter</div>
+        <div class="card-subtitle">Use the slider to hide low-volume cells.</div>
+        <div class="card-file">Source: <code>src/charts/heatmap.js</code></div>
+        <div class="card-controls">
+          <label class="control">
+            <span class="control-label">Min threshold</span>
+            <input type="range" id="heatmap-threshold-heatmap" min="0" max="100" value="0" />
+            <span id="heatmap-threshold-value-heatmap" class="control-value">0%</span>
+          </label>
+        </div>
+        <div id="chart-heatmap" class="demo-chart"></div>
+      </section>
+
+      <section class="card">
+        <div class="card-title">Volume Candle (Live)</div>
+        <div class="card-subtitle">Each candle body is split by buy vs sell volume and updates with trades.</div>
+        <div class="card-file">Source: <code>src/charts/volume-candle.js</code></div>
+        <div id="chart-volume-candle" class="demo-chart"></div>
+        <div class="card-hint">Tip: watch the split change as trades stream in.</div>
+      </section>
+
+      <section class="card">
+        <div class="card-title">Footprint (Live)</div>
+        <div class="card-subtitle">Bid/ask per price level updates for the current candle in real-time.</div>
+        <div class="card-file">Source: <code>src/charts/footprint-live.js</code></div>
+        <div id="chart-footprint-live" class="demo-chart"></div>
+        <div class="card-hint">Tip: last candle updates live from streaming trades.</div>
+      </section>
+
+      <section class="card">
+        <div class="card-title">Indicators</div>
+        <div class="card-subtitle">H-lines (styles), V-line, trendlines, band, volume profile, markers.</div>
+        <div class="card-file">Source: <code>src/charts/indicators.js</code></div>
+        <div id="chart-indicators" class="demo-chart"></div>
+      </section>
+
+      <section class="card">
+        <div class="card-title">Draggable Order Lines</div>
+        <div class="card-subtitle">Drag SL/TP/Limit lines; callbacks fire on drop.</div>
+        <div class="card-file">Source: <code>src/charts/orders.js</code></div>
+        <div id="chart-orders" class="demo-chart"></div>
+        <div class="card-status">
+          <span class="muted">Order status:</span>
+          <span id="order-log-orders" class="status-text">Ready</span>
+        </div>
+        <div class="card-hint">Tip: drag the colored lines up/down.</div>
+      </section>
+
+      <section class="card">
+        <div class="card-title">Histogram Panes (Resizable)</div>
+        <div class="card-subtitle">Independent scaling, separate pane(s), drag the divider to resize.</div>
+        <div class="card-file">Source: <code>src/charts/histograms.js</code></div>
+        <div id="chart-histograms" class="demo-chart"></div>
+        <div class="card-hint">Tip: hover the separator for the resize grip.</div>
+      </section>
+    </div>
+  </main>
+
+  <script type="module" src="./src/demo.js"></script>
+</body>
+</html>
+

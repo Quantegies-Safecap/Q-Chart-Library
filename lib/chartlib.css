@@ -1,0 +1,49 @@
+:root {
+  --chartlib-background: #0d1117;
+  --chartlib-grid: #1f2937;
+  --chartlib-text: #9ca3af;
+  --chartlib-candle-up: #16a34a;
+  --chartlib-candle-down: #ef4444;
+  --chartlib-wick: #e5e7eb;
+  --chartlib-line: #38bdf8;
+  --chartlib-heat-low: rgba(56, 189, 248, 0.08);
+  --chartlib-heat-high: rgba(56, 189, 248, 0.7);
+  --chartlib-footprint-ask: #fca5a5;
+  --chartlib-footprint-bid: #93c5fd;
+}
+
+.chartlib-container {
+  background: var(--chartlib-background);
+  color: var(--chartlib-text);
+  user-select: none;
+  overflow: hidden;
+  border: 1px solid #111827;
+  border-radius: 8px;
+  box-shadow: none;
+}
+
+.chartlib-container canvas {
+  image-rendering: optimizeQuality;
+}
+
+.chartlib-reset-latest {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  z-index: 5;
+  width: 32px;
+  height: 32px;
+  border-radius: 999px;
+  border: 1px solid rgba(148, 163, 184, 0.25);
+  background: rgba(15, 23, 42, 0.85);
+  color: #e2e8f0;
+  font-size: 16px;
+  line-height: 1;
+  display: none;
+  cursor: pointer;
+}
+
+.chartlib-reset-latest:hover {
+  border-color: rgba(148, 163, 184, 0.45);
+  background: rgba(15, 23, 42, 0.95);
+}
